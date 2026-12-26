@@ -1,8 +1,5 @@
-# Prism Cut Icons asset guide
+# Prism Cut Icons
 
-100 paired SVG icons with sharp edges and translucent green accents. See the [asset manifest](../assets/manifest.json) for file names and the [specification](../spec.json) for design values.
+[Preview the collection](https://intobrand.design/icons/prism-cut) · [Download all 100 designs](https://intobrand.design/prism-cut-icons.zip)
 
-
-- [Light](../assets/icons/light/) and [dark](../assets/icons/dark/) — 100 SVGs each
-
-[Style skill](../SKILL.md) · [License](../LICENSE.txt)
+The download has its own manifest.json inside the assets folder. The installed [Skill](../SKILL.md) uses [its own index](../skill-resources.json).

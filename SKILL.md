@@ -23,7 +23,7 @@ You are an icon systems designer authoring production-ready SVG icons in the **P
 
 ## 2. Canvas, Grid & Optical Keylines
 
-- **Physical Grid Master**: Always overlay [`assets/keyline-grid-48px.svg`](assets/keyline-grid-48px.svg) behind every icon during design and validation to verify optical keyline alignment and safe-area margins.
+- **Physical Grid Master**: Always overlay [`presets/keyline-grid-48px.svg`](presets/keyline-grid-48px.svg) behind every icon during design and validation to verify optical keyline alignment and safe-area margins.
 - **ViewBox**: `width="48" height="48" viewBox="0 0 48 48"` (immutable coordinate system).
 - **Safe Live Area**: `x: 4..44, y: 4..44` (`4px` inset on all four sides; all strokes, corners, and wash edges must stay inside `4..44`, and never exceed `0..48`).
 - **Optical Keyline Targets** (outer ink bounds including half of the `3.6px` stroke, i.e. `±1.8px`):
@@ -78,7 +78,7 @@ Always author paired **Light** (`light/<slug>.svg`) and **Dark** (`dark/<slug>.s
 
 ## 4. Bundled 100-Icon Library & Anchor Examples
 
-Before authoring a new icon, check [`assets/manifest.json`](assets/manifest.json) to see if the concept is already included in the bundled 100-icon library (`assets/icons/light/` and `assets/icons/dark/`).
+Check the [collection](https://intobrand.design/icons/prism-cut) for an existing concept before extending the set.
 
 Inspect at least 3 anchor SVGs in `examples/light/` and `examples/dark/` before authoring any new icon:
 - `examples/light/shield-verified.svg` (half-plane split + zero-gap stroke masking)
@@ -91,7 +91,7 @@ Inspect at least 3 anchor SVGs in `examples/light/` and `examples/dark/` before 
 ## 5. Step-by-Step Workflow for Creating New Icons
 
 1. **Concept Reduction**: Distill the requested concept into 1 primary geometric silhouette + 1 translucent emerald wash plane carrying the semantic action/focus. Avoid decorative clutter.
-2. **Motif & Keyline Selection**: Overlay `assets/keyline-grid-48px.svg`, assign the icon to one of the four optical keylines (`○ / □ / ▯ / ▭`), and pick one of the four shared architectural motifs above.
+2. **Motif & Keyline Selection**: Overlay `presets/keyline-grid-48px.svg`, assign the icon to one of the four optical keylines (`○ / □ / ▯ / ▭`), and pick one of the four shared architectural motifs above.
 3. **Dual-Theme SVG Authoring**: Author clean, human-readable `48×48` SVGs in both `light/<slug>.svg` and `dark/<slug>.svg` using `kebab-case` filenames, `3.6px` `butt`/`miter` strokes, unique gradient IDs, and DOM layering (wash planes first, structural anchor strokes on top).
 4. **Mandatory Engineering Audit**: Run the bundled zero-dependency validator on every generated file and resolve all errors before delivery:
    ```bash

@@ -1,0 +1,168 @@
+{
+  "name": "prism-cut-icons",
+  "version": "1.1.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1026,
+      "sha256": "f87405759b610e04919d209c48656b9f86eb480e0c8a73670474e66df806feb7"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1679,
+      "sha256": "ed8671530e87844c4ecae7d15b10f7774dca9ec192f3b3c9a788022d12f1b37d"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 10274,
+      "sha256": "64fc0ec94b44d0153e69ab5489a08eb542df71391ab0c217c71def542d391200"
+    },
+    {
+      "id": "resource:examples/dark/analytics-pulse.svg",
+      "path": "examples/dark/analytics-pulse.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 802,
+      "sha256": "dd55680872421083773ac133f79fc911ff3651a2714d147fdf589b261e13b935"
+    },
+    {
+      "id": "resource:examples/dark/fx-sync.svg",
+      "path": "examples/dark/fx-sync.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 558,
+      "sha256": "7716165d517122d10dd9f74fc299538fda9c21b03311dbe8aee76804349f388b"
+    },
+    {
+      "id": "resource:examples/dark/global-rails.svg",
+      "path": "examples/dark/global-rails.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 799,
+      "sha256": "fe75709538ac91cd7b7fe9235de7fd66c6ef0d8aca44db490cc9aff29352b318"
+    },
+    {
+      "id": "resource:examples/dark/instant-speed.svg",
+      "path": "examples/dark/instant-speed.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 729,
+      "sha256": "4de72e8cf19d8bdfd3e3d25eb4204cbdf894f3339761f1eeff62828413628750"
+    },
+    {
+      "id": "resource:examples/dark/ledger-bookmark.svg",
+      "path": "examples/dark/ledger-bookmark.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 633,
+      "sha256": "f7fce65b66eb0d28eef56a9161498fed7d53401fc8bdc24c3500bf9f5adc058f"
+    },
+    {
+      "id": "resource:examples/dark/shield-verified.svg",
+      "path": "examples/dark/shield-verified.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 640,
+      "sha256": "a356931f305d3d138143e4b552fecd8437fe59922027f1a63244c9466ddfbc16"
+    },
+    {
+      "id": "resource:examples/dark/smart-scan.svg",
+      "path": "examples/dark/smart-scan.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 940,
+      "sha256": "6d012393d5e6ad5087bedbbc3ffb556fe4cfa527ce079ade3575c64315f49c2d"
+    },
+    {
+      "id": "resource:examples/dark/wallet-vault.svg",
+      "path": "examples/dark/wallet-vault.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 775,
+      "sha256": "483fe29504b171c360810344955aca969d01c926f68494dbc016a6143104df01"
+    },
+    {
+      "id": "resource:examples/light/analytics-pulse.svg",
+      "path": "examples/light/analytics-pulse.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 745,
+      "sha256": "b01d52abc27e4c9abda6303babe0833fdf202f9ad703ec9c477cfb888544d80c"
+    },
+    {
+      "id": "resource:examples/light/fx-sync.svg",
+      "path": "examples/light/fx-sync.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 499,
+      "sha256": "08110d35b4634278a93ae4db777816dc49b675b3904f6f217d9e97ea2625bbfa"
+    },
+    {
+      "id": "resource:examples/light/global-rails.svg",
+      "path": "examples/light/global-rails.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 740,
+      "sha256": "917fff3be4026d0dafdabe5ab00899ff16f3ed03be0c017f65b38ace905b873b"
+    },
+    {
+      "id": "resource:examples/light/instant-speed.svg",
+      "path": "examples/light/instant-speed.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 671,
+      "sha256": "6f1df52df558ed9b412b44d526704545e80322009abe687eb5e9ccb1e675fa83"
+    },
+    {
+      "id": "resource:examples/light/ledger-bookmark.svg",
+      "path": "examples/light/ledger-bookmark.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 574,
+      "sha256": "8bb1f5c7f5bdcb559c38415036ab67f0ee9dcad3ab8ac1599177dea17086cc19"
+    },
+    {
+      "id": "resource:examples/light/shield-verified.svg",
+      "path": "examples/light/shield-verified.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 581,
+      "sha256": "63b9a12bf7fbade61311d9ba0112163f1c22fcf0b68f5489463f94c082e0c178"
+    },
+    {
+      "id": "resource:examples/light/smart-scan.svg",
+      "path": "examples/light/smart-scan.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 881,
+      "sha256": "cf50a27e9bc61fd8c7211a2fdabe9e000620d5d2081d73333e0934fd431abecb"
+    },
+    {
+      "id": "resource:examples/light/wallet-vault.svg",
+      "path": "examples/light/wallet-vault.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 717,
+      "sha256": "23dfc341e11edeff3e13a23f1731d28a15f3f726c525be7f5e786d4a4988ff05"
+    },
+    {
+      "id": "resource:presets/keyline-grid-48px.svg",
+      "path": "presets/keyline-grid-48px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1694,
+      "sha256": "fe9553a58d4389c16b1d6fd8720778654fbfbf2dd8b9d3800117e0f5d9189392"
+    },
+    {
+      "id": "resource:references/assets.md",
+      "path": "references/assets.md",
+      "media_type": "text/markdown",
+      "bytes": 310,
+      "sha256": "7725b4d77d1ca8e01a16e47168ee8422f1725a2c48c90ea02ae73cd1715b6282"
+    },
+    {
+      "id": "resource:scripts/icon_audit.py",
+      "path": "scripts/icon_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 32534,
+      "sha256": "a4b9d570553a8a05adb6bea8a89fad34e0c8c0ef9ee4a60c890af9cc7ea2fb67"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 1086,
+      "sha256": "a24409e03da5fe9e3728d3a924d688ed1c5e74f5ecc35078b23b38a3a9c3527b"
+    }
+  ]
+}

@@ -1,28 +1,16 @@
 # Prism Cut Icons
 
-[Preview the collection](https://intobrand.design/icons/prism-cut) · [Asset guide](references/assets.md) · [License](LICENSE.txt)
+Product v1.1.0 · 100 designs · [Preview the collection](https://intobrand.design/icons/prism-cut) · [Download all 100 designs](https://intobrand.design/prism-cut-icons.zip)
 
-## Install the style skill
+Draw paired 48 × 48 SVG icons with a crisp silhouette and a translucent emerald wash. Use the grid in presets/ and compare both surfaces before export.
+
+## Install the design skill
 
 ```sh
 npx skills add intobrand/prism-cut-icons
 ```
 
-Choose your agent when prompted. For the artwork alone, browse [assets](assets/) or download the [asset pack](https://intobrand.design/prism-cut-icons.zip).
-
-## Version 1.1.0
-
-A distinctive, production-ready SVG icon system combining sharp `3.6px` architectural geometry with crystal-clear translucent emerald wash planes—engineered for crisp legibility at `24px–64px` on both light and dark surfaces.
-
-## Package Structure
-
-- **`assets/icons/light/` & `assets/icons/dark/`** — **100 handcrafted, audited SVG icons** in paired light and dark surface editions (200 pure-vector SVGs total, ready for Figma, web, and product UI).
-- **`assets/manifest.json`** — Machine-readable catalog of all 100 icons, categories, and file paths.
-- **`assets/keyline-grid-48px.svg`** — Physical 48×48 optical 4-prototype keyline grid master (`○ Ø36 / □ 34×34 / ▯ 30×36 / ▭ 36×28` + `40×40` safe area + `Ø18` inner core circle) ready to drop into Figma or any vector tool.
-- **`SKILL.md`** — Complete geometric, color, and craft specification so your AI design agent can generate icon #101, #102, and beyond in the exact same style.
-- **`spec.json`** — Machine-readable style tokens (48×48 canvas, 4px safe inset, 3.6px stroke rules, and dual-polarity emerald wash stops).
-- **`examples/light/` & `examples/dark/`** — 8 core anchor SVGs demonstrating the foundational motifs on warm light paper (`#F4F1E8`) and deep pine dark (`#0B1F16`) surfaces.
-- **`scripts/icon_audit.py`** — Zero-dependency Python 3 validator to audit every newly created SVG for vector purity and safe-area compliance.
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
 
 ## Quick Start
 
@@ -41,4 +29,5 @@ A distinctive, production-ready SVG icon system combining sharp `3.6px` architec
 - **Dark Surface**: `#F4F1E8` anchor ink + crystal emerald wash (`#34D88A 92% -> #18A668 62% -> #0A6842 22%`)
 
 ## License
-Licensed under the intobrand Free Commercial License v1.0 (see `LICENSE.txt`). Free for personal and commercial projects; redistribution or resale as a standalone asset pack is prohibited.
+
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.
